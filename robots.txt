@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://data.mathiscertenais.com/sitemap.xml
+Sitemap: https://mathiscertenais.fr/sitemap.xml

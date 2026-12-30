@@ -1,4 +1,4 @@
-# data.mathiscertenais.com — Mathis Certenais, Data & IA
+# mathiscertenais.fr — Mathis Certenais, Data & IA
 
 Site vitrine business de Mathis Certenais : **Diagnostic Data** (10 jours, prix fixe,
 garantie 3× ou remboursé) et **Implémentation** (systèmes data/IA pour PME et ETI).
@@ -8,7 +8,7 @@ garantie 3× ou remboursé) et **Implémentation** (systèmes data/IA pour PME e
   socle visuel que `running.mathiscertenais.com`.
 - Formulaire de contact en POST natif vers Web3Forms, redirection vers `/merci`.
 - Déployé sur **Cloudflare Pages** (projet `mathiscertenais-data`), domaine
-  `data.mathiscertenais.com`. Le portfolio recherche reste sur `mathiscertenais.com`.
+  `mathiscertenais.fr`. Le portfolio recherche reste sur `mathiscertenais.com`.
 
 ## Pages
 
@@ -27,7 +27,7 @@ Cloudflare Pages sert automatiquement `/diagnostic` depuis `diagnostic.html` (UR
 ## À remplacer avant mise en ligne
 
 - `WEB3FORMS_KEY_A_REMPLIR` dans `index.html` : créer la clé sur <https://web3forms.com>
-  pour `contact@mathiscertenais.com`, puis :
+  pour `contact@mathiscertenais.fr`, puis :
 
   ```bash
   sed -i '' 's/WEB3FORMS_KEY_A_REMPLIR/TA_CLE/' index.html
@@ -54,8 +54,9 @@ WRANGLER_HIDE_BANNER=true npx --yes wrangler pages deploy . \
   --project-name=mathiscertenais-data --branch=main --commit-dirty=true
 ```
 
-Le worker `_worker.js` redirige `mathiscertenais-data.pages.dev` et les préversions vers
-`https://data.mathiscertenais.com` en 301.
+Le worker `_worker.js` redirige `mathiscertenais-data.pages.dev`, les préversions,
+`www.mathiscertenais.fr` et `data.mathiscertenais.com` vers
+`https://mathiscertenais.fr` en 301.
 
 ## Structure
 
