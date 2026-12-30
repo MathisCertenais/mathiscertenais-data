@@ -62,7 +62,7 @@ Le worker `_worker.js` redirige `mathiscertenais-data.pages.dev`, les préversio
 
 ```
 ├── index.html, diagnostic.html, implementation.html, …
-├── style.css            # design system complet (tokens coach-running + sections Hormozi)
+├── assets/style.css     # design system complet (tokens coach-running + sections Hormozi)
 ├── _worker.js           # redirection 301 vers le domaine canonique
 ├── assets/mathis.webp   # portrait (selfie, recadré 4:5)
 ├── assets/og.png        # carte sociale 1200×630
